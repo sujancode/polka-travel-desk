@@ -1,0 +1,19 @@
+[package]
+name = "travel-desk"
+version = "0.1.0"
+edition = "2021"
+description = "Ouro Travels: a voice agent made with the Polka ADK that finds flights and hotels in Nepal and checks bookings"
+license = "MIT"
+publish = false
+
+[dependencies]
+agent = { git = "https://github.com/sujancode/polka-adk" }
+voice = { git = "https://github.com/sujancode/polka-adk" }
+harness = { git = "https://github.com/sujancode/polka-adk" }
+gateway = { git = "https://github.com/sujancode/polka-adk" }
+futures-util = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+futures-executor = "0.3"

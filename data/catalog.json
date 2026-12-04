@@ -1,0 +1,24 @@
+{
+  "flights": [
+    { "code": "U4 601", "airline": "Buddha Air", "from": "Kathmandu", "to": "Pokhara", "date": "2027-01-10", "departs": "07:30", "arrives": "08:00", "price_usd": 112, "seats_left": 9 },
+    { "code": "YT 673", "airline": "Yeti Airlines", "from": "Kathmandu", "to": "Pokhara", "date": "2027-01-10", "departs": "11:15", "arrives": "11:45", "price_usd": 98, "seats_left": 4 },
+    { "code": "U4 609", "airline": "Buddha Air", "from": "Kathmandu", "to": "Pokhara", "date": "2027-01-10", "departs": "15:40", "arrives": "16:10", "price_usd": 105, "seats_left": 0 },
+    { "code": "U4 602", "airline": "Buddha Air", "from": "Pokhara", "to": "Kathmandu", "date": "2027-01-15", "departs": "09:00", "arrives": "09:30", "price_usd": 112, "seats_left": 12 },
+    { "code": "YT 674", "airline": "Yeti Airlines", "from": "Pokhara", "to": "Kathmandu", "date": "2027-01-15", "departs": "16:20", "arrives": "16:50", "price_usd": 98, "seats_left": 6 },
+    { "code": "U4 211", "airline": "Buddha Air", "from": "Kathmandu", "to": "Chitwan", "date": "2027-01-10", "departs": "10:00", "arrives": "10:25", "price_usd": 89, "seats_left": 7 },
+    { "code": "TA 101", "airline": "Tara Air", "from": "Kathmandu", "to": "Lukla", "date": "2027-01-12", "departs": "06:30", "arrives": "07:05", "price_usd": 217, "seats_left": 3 }
+  ],
+  "hotels": [
+    { "name": "Phewa Shore Retreat", "city": "Pokhara", "lake_view": true, "family_rooms": true, "price_per_night_usd": 145, "rating": 4.6, "note": "rooms for four with two beds, a garden on the lake, boats from the hotel" },
+    { "name": "Barahi Lakeside Inn", "city": "Pokhara", "lake_view": true, "family_rooms": false, "price_per_night_usd": 72, "rating": 4.2, "note": "doubles only, on the lakeside road" },
+    { "name": "Sarangkot Ridge Lodge", "city": "Pokhara", "lake_view": true, "family_rooms": true, "price_per_night_usd": 118, "rating": 4.4, "note": "on the hill above the lake, sunrise over the Annapurnas, 20 minutes from town" },
+    { "name": "Old Bazaar Guesthouse", "city": "Pokhara", "lake_view": false, "family_rooms": true, "price_per_night_usd": 41, "rating": 4.0, "note": "in the old town, quiet, a family room for four" },
+    { "name": "Thamel Courtyard Hotel", "city": "Kathmandu", "lake_view": false, "family_rooms": true, "price_per_night_usd": 88, "rating": 4.3, "note": "a courtyard garden, ten minutes' walk to Durbar Marg" },
+    { "name": "Rapti River Camp", "city": "Chitwan", "lake_view": false, "family_rooms": true, "price_per_night_usd": 96, "rating": 4.5, "note": "jungle walks and a safari each morning included" }
+  ],
+  "bookings": [
+    { "reference": "OT-1042", "name": "Maya Thapa", "trip": "Kathmandu to Pokhara, two nights at Barahi Lakeside Inn", "travel_date": "2026-12-12", "total_usd": 340, "paid": true },
+    { "reference": "OT-1057", "name": "Maya Thapa", "trip": "Chitwan, three nights at Rapti River Camp", "travel_date": "2026-12-18", "total_usd": 412, "paid": false },
+    { "reference": "OT-1061", "name": "Anita Gurung", "trip": "Lukla flight and two nights in Namche", "travel_date": "2027-01-12", "total_usd": 655, "paid": true }
+  ]
+}
